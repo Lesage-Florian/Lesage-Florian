@@ -11,7 +11,7 @@ Ce GitHub a pour objectif de partager et documenter mes projets d'infrastructure
 ## Projets publiés
 
 * **[HomeLab Réseau & Système sous Hyper-V](https://github.com/Lesage-Florian/HomeLab-HyperV)** — Déploiement d'une infrastructure PME virtualisée complète sous Hyper-V : pare-feu et routage inter-VLAN **OPNsense** (5 VLANs segmentés : Direction, RH, Admin, Supervision, Serveurs), contrôleur de domaine **Active Directory** (AD DS / DNS), serveur de fichiers Windows Server, supervision **Centreon** (SNMP) et stratégie de sauvegarde 3-2-1 avec **Veeam**.
-* **[Audit Cybersécurité & Refonte d'Infrastructure — DATASC.SEA](https://github.com/Lesage-Florian/Projet-Liora-Audit)** — Projet fil rouge d'analyse de risques (41 vulnérabilités identifiées et priorisées) et de conception d'une architecture hybride résiliente pour une PME en croissance : clusters **Hyper-V** redondants, haute disponibilité réseau (**FortiGate 60F** en HA, switches 10G LACP, Wi-Fi **Aruba** WPA3-Enterprise / RADIUS), segmentation en 12 VLANs avec matrice d'ACL en refus par défaut (*Deny All*), plan de sauvegarde **3-2-1-1-0** (NAS Synology, **Veeam**, **AWS S3** immuable & **Glacier**) et chiffrage budgétaire CAPEX/OPEX.
+* **[Audit Cybersécurité & Refonte d'Infrastructure — DATASC.SEA](https://github.com/Lesage-Florian/Projet-Liora-Audit)** — Projet fil rouge d'analyse de risques et de conception d'une architecture hybride résiliente pour une PME en croissance : clusters **Hyper-V** redondants, haute disponibilité réseau, segmentation en 12 VLANs avec matrice d'ACL en deny par défaut, plan de sauvegarde **3-2-1-1-0** (NAS Synology, **Veeam**, **AWS S3** immuable & **Glacier**) et chiffrage budgétaire CAPEX/OPEX.
 
 ---
 
