@@ -4,7 +4,7 @@
 
 En fin de formation **Administrateur d'Infrastructures Sécurisées** (titre RNCP 37680 de niveau 6 chez DataScientest / Liora), je suis titulaire de la certification **Cisco CCNA** et je prépare actuellement la certification **AWS Solutions Architect Associate**. Issu d'une reconversion professionnelle, je suis disponible immédiatement pour un stage de fin d'études (350 h minimum) ou un poste en CDI/CDD.
 
-Ce GitHub a pour objectif de partager et documenter mes projets d'infrastructure, mes labs techniques et mes études d'architecture.
+Ce GitHub a pour objectif de partager et documenter mes projets d'infrastructure et mes labs techniques.
 
 ---
 
