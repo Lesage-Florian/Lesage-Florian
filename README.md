@@ -27,16 +27,13 @@ Ce GitHub a pour objectif de partager et documenter mes projets d'infrastructure
 ![Bash](https://img.shields.io/badge/Bash-1E3A5F?style=flat-square&logo=gnubash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-1E3A5F?style=flat-square&logo=linux&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-1E3A5F?style=flat-square&logo=ubuntu&logoColor=white)
-![AlmaLinux](https://img.shields.io/badge/AlmaLinux-1E3A5F?style=flat-square&logo=almalinux&logoColor=white)
 
 ### Réseaux & Sécurité
 ![Architecture réseau](https://img.shields.io/badge/Architecture%20r%C3%A9seau-1E293B?style=flat-square)
 ![VLAN 802.1Q](https://img.shields.io/badge/VLAN%20802.1Q-1E293B?style=flat-square)
 ![ACLs](https://img.shields.io/badge/ACLs-1E293B?style=flat-square)
 ![LACP](https://img.shields.io/badge/LACP-1E293B?style=flat-square)
-![RADIUS](https://img.shields.io/badge/RADIUS-1E293B?style=flat-square)
 ![OPNsense](https://img.shields.io/badge/OPNsense-1E293B?style=flat-square&logo=opnsense&logoColor=white)
-![FortiGate](https://img.shields.io/badge/FortiGate-1E293B?style=flat-square&logo=fortinet&logoColor=white)
 ![VPN IPsec](https://img.shields.io/badge/VPN%20IPsec-1E293B?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1E293B?style=flat-square&logo=wireshark&logoColor=white)
 
@@ -57,7 +54,6 @@ Ce GitHub a pour objectif de partager et documenter mes projets d'infrastructure
 ![Splunk](https://img.shields.io/badge/Splunk-0F4C5C?style=flat-square&logo=splunk&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-0F4C5C?style=flat-square&logo=grafana&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-0F4C5C?style=flat-square&logo=prometheus&logoColor=white)
-![DFIR-IRIS](https://img.shields.io/badge/DFIR--IRIS-0F4C5C?style=flat-square)
 ![Veeam](https://img.shields.io/badge/Veeam-0F4C5C?style=flat-square)
 
 ---
